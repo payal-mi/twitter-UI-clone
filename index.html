@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home/x</title>
+    <link rel="shortcut icon" href="https://abs.twimg.com/favicons/twitter-pip.3.ico">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="./src/output.css">
+
+</head>
+
+<body class="bg-black text-white">
+    <div class="flex md:container mx-auto my-4">
+        <div class="first w-16 md:w-[70%]">
+
+
+
+            <div class="sidebar flex md:items-end flex-col sticky top-0">
+                <div class="logo invert my-4 self-start mx-2 md:mx-16">
+                    <svg viewBox="0 0 24 24" class="w-8 h-8 m-auto fill-black cursor-pointer">
+                        <g>
+
+
+                            <path
+                                d="M18.244 2H21.5l-7.19 8.21L22 22h-6.828l-5.34-6.99L3.5 22H.244l7.684-8.773L0 2h6.828l4.83 6.314L18.244 2zm-1.197 18h1.898L6.104 4H4.07l12.977 16z" />
+                            </path>
+                        </g>
+
+                    </svg>
+                </div>
+                <!-- <ul class="flex flex-col text-xl space-y-3 font-semibold"> -->
+                <ul class="flex flex-col text-2xl space-y-3 font-bold md:px-11 w-full">
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:md:w-fit hover:bg-gray-9md:00 px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">home</span><span class="hidden md:block">
+                            Home</span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">search</span> <span
+                            class="hidden md:block">Explore</span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">notifications</span> <span
+                            class="hidden md:block">Notifications </span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">mail</span><span class="hidden md:block">
+                            Messages </span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">smart_toy</span><span class="hidden md:block">
+                            Grok </span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">bookmark</span> <span class="hidden md:block">
+                            Bookmarks</span>
+
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">list</span> <span class="hidden md:block">Lists
+                        </span>
+
+                    </li>
+
+
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">groups</span> <span class="hidden md:block">
+                            Communities</span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">workspace_premium</span> <span
+                            class="hidden md:block">Premium</span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">person</span> <span
+                            class="hidden md:block">Profile </span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                        <span class="text-3xl material-symbols-outlined">more_horiz</span> <span
+                            class="hidden md:block">More </span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center mr-4 md:w-fit hover:bg-gray-900 md:px-5 py-3 hover:rounded-full hover:cursor-pointer">
+                    </li>
+                    <li>
+                        <div class="btn w-full text-center my-4 ">
+                            <button
+                                class="hidden md:block bg-[#1d9bf0] px-20 text-xl rounded-full py-3 text-white">Post</button>
+                            <button
+                                class="md:hidden bg-[#1d9bf0] px-2 md:px-3 text-xl rounded-full py-1  md:py-3 text-white">
+                                <span class="material-symbols-outlined">edit</span></button>
+                        </div>
+                    </li>
+
+                </ul>
+                <div class="user w-full justify-end mt-10 mx-10 hidden md:flex">
+                    <div
+                        class="item px-3 p-3 flex justify-center rounded-full w-fit items-center bg-slate-800 mx-5 gap-5 hover:bg-gray-900 cursor-pointer">
+                        <div class="flex gap-3">
+
+                            <div class="p1"><img class="p-3 w-12 h-12"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuMsZcKw2zC-aWymZLS3-0ZUT9AjmKN8CDSA&s"
+                                    alt="vercel"></div>
+                            <div class="p2">
+                                <div>Payal Mishra</div>
+                                <div class="text-gray-500">@CodeWithPayal</div>
+                            </div>
+                            <div class="p3 text-2xl">
+                                ...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="second w-full border-[1px] border-x-gray-700 border-y-black">
+            <div class="top flex p-3 top-0 bg-black backdrop-blur-lg opacity-80 sticky">
+                <div class="absolute w-16 h-1 rounded-full bg-blue-500 bottom-0 left-[14%] z-10"></div>
+                <div class="left w-1/2 flex justify-center font-bold text-lg">For You</div>
+                <div class="right w-1/2 flex justify-center font-bold text-lg">Following </div>
+                <div class="settings mx-2"><span class="material-symbols-outlined">settings</span>
+                </div>
+            </div>
+            <div class="h-[1px] w-full bg bg-gray-700"></div>
+            <div class="whatishapp flex gap-4 border-gray-600 my-3">
+                <div class="img m-2 w-16">
+                    <img class="rounded-full w-12 h-11"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuMsZcKw2zC-aWymZLS3-0ZUT9AjmKN8CDSA&s"
+                        alt="">
+                </div>
+                <div class="w-full">
+                    <input class="w-full h-7 my-2 text-xl bg-black text-white outline-none" type="text"
+                        placeholder="What is happening?!">
+                    <div class="text-blue-600 flex items-center gap-1">
+                        <span class="material-symbols-outlined">globe_asia</span>
+                        <span class="font-bold">Everyone can reply</span>
+                    </div>
+                    <div class="w-[90%] h-[0.2px] bg-gray-700 my-3"></div>
+                    <div class="flex justify-between">
+
+                        <div class="blueicons flex gap-2 text-blue-400 items-center">
+                            <span class="material-symbols-outlined cursor-pointer">image</span>
+                            <span class="material-symbols-outlined cursor-pointer">gif</span>
+                            <span class="material-symbols-outlined cursor-pointer">ballot</span>
+                            <span class="material-symbols-outlined cursor-pointer">sentiment_satisfied</span>
+                            <span class="material-symbols-outlined">calendar_month</span>
+                            <span class="material-symbols-outlined cursor-pointer">pin_drop</span>
+                        </div>
+                        <div class="postbtn">
+                            <button
+                                class=" bg-[#1d9bf0] px-6 mx-4 text-sm rounded-full py-2 text-white font-bold">Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="posts">
+                <div class="post border-[1px] border-y-gray-700 border-x-0">
+                    <div class="flex">
+
+                        <div class="image m-4">
+                            <img class="rounded-full w-12 h-11"
+                                src="data:image/jpeg;base64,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"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold  hover:underline cursor-pointer text-white">Jay Vaghasiya
+                            </span> <span class="text-gray-500">@PicturesFolder . 6h</span>
+                            <div>legend</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt3cOwOGIerxFrJHwgBM6l7e3oiVDhP5K9UQ&s"
+                                    alt="">
+                            </div>
+                            <div class="flex justify-between items-center max-w-[400px] mt-3 text-gray-500">
+
+                                <div class="flex items-center transition-colors  hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">chat_bubble</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-green-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">repeat</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-pink-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">favorite</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined">bar_chart</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="post border-[1px] border-y-gray-700 border-x-0">
+                    <div class="flex">
+
+                        <div class="image m-4">
+                            <img class="rounded-full w-12 h-11"
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ76rz3LSHz6G8tMw8KFOAcA7BbIQEmRcdE1g&s"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold  hover:underline cursor-pointer text-white">Elon Musk
+                            </span> <span class="text-gray-500">@PicturesFolder . 4h</span>
+                            <div> I spent $44  billion for this app and now Lizard boy just decided to hit copy and paste. its personal now . see you inthe cage juck </div>
+                           
+                            <div class="flex justify-between items-center max-w-[400px] mt-3 text-gray-500">
+
+                                <div class="flex items-center transition-colors  hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">chat_bubble</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-green-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">repeat</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-pink-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">favorite</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined">bar_chart</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="post border-[1px] border-y-gray-700 border-x-0">
+                    <div class="flex">
+
+                        <div class="image m-4">
+                            <img class="rounded-full w-12 h-11"
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-klk59oRABNLY65sceHMVPsD8aUG38HeNEQ&s"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold  hover:underline cursor-pointer text-white">Payal Mishra
+                            </span> <span class="text-gray-500">@PicturesFolder . 6h</span>
+                            <div>legend</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl" src="https://pbs.twimg.com/media/ETTbBRtUcAALkxk.jpg" alt="">
+                            </div>
+                            <div class="flex justify-between items-center max-w-[400px] mt-3 text-gray-500">
+
+                                <div class="flex items-center transition-colors  hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">chat_bubble</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-green-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">repeat</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-pink-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">favorite</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined">bar_chart</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="post border-[1px] border-y-gray-700 border-x-0">
+                    <div class="flex">
+
+                        <div class="image m-4">
+                            <img class="rounded-full w-12 h-11"
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ76rz3LSHz6G8tMw8KFOAcA7BbIQEmRcdE1g&s"
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+                            <span class="font-bold  hover:underline cursor-pointer text-white">jigar Patel
+                            </span> <span class="text-gray-500">@PicturesFolder . 3h</span>
+                            <div>Coding........</div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRomg1TpXCFU_0TIc3iJ71xsbgWrh-7NuphHg&s"
+                                    alt="">
+                            </div>
+                           <div class="flex justify-between items-center max-w-[400px] mt-3 text-gray-500">
+
+                                <div class="flex items-center transition-colors  hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">chat_bubble</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-green-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">repeat</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-pink-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[19px]">favorite</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-blue-500 gap24px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined">bar_chart</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="post border-[1px] border-y-gray-700 border-x-0">
+                    <div class="flex">
+
+                        <div class="image m-4">
+                            <img class="rounded-full w-12 h-11"
+                                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAdVBMVEX////zUyWBvAYFpvD/ugj/uAAAo/B8ugD83tfm8dPzTx7/+vnu9eKs0mv3nYq11oD/1YH4/P//9eL/0GzT7fz/8dP1dVTzSgrzSxaAyvZAt/P1cEz95N38/fnyRwDzQQD5r570+e3M46aS0vf/+e3/1Hr/46nJNUUCAAABP0lEQVR4nO3cRwoCQRRFUXPOqc253f8SHdk4KHAgX0HPrWnB42zgl0qSJOmv2raiK6Z27eh6KeFmv8zeeK+/HLqPqV4zun5KuOiUY8uehJXYCAkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT8r3GTL2L5+v/Q4iK4QnobRnVNCSZL0D11W0Y0fU9d8FFt+SwnXjegK4aQe3TQtrMb2LKzFRkhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISPhp4a/fL52FV0zt5tFNUkJJkvSz3QHoCABuxiKjPwAAAABJRU5ErkJggg=="
+                                alt="">
+                        </div>
+                        <div class="content my-3">
+
+                            <span class="font-bold  hover:underline cursor-pointer text-white">Nisha Mehta
+                            </span> <span class="text-gray-500">@PicturesFolder . 8h</span>
+                            <div>Coding life Me and my code
+                            </div>
+                            <div class="postimg m-4 ml-0">
+                                <img class="rounded-xl"
+                                    src="https://preview.redd.it/me-a-newbie-programmer-v0-3941tf32i3271.jpg?width=640&crop=smart&auto=webp&s=4fa2287fcf23c7e0096e6b0f4565fc1c8df99347"
+                                    alt="">
+                            </div>
+                            <div class="flex justify-between items-center w-full max-w-[400px] mt-4 px-2 text-gray-500">
+
+                                <div class="flex items-center transition-colors  hover:text-blue-500 gap23px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[10px]">chat_bubble</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-green-500 gap23px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[10px]">repeat</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-pink-500 gap23px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[10px]">favorite</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                                <div class="flex items-center transition-colors hover:text-blue-500 gap23px">
+                                    <div class=" p-2 group-hover:bg-green-400/10 rounded-full">
+
+                                        <span class="material-symbols-outlined text-[10x]">bar_chart</span>
+                                    </div>
+                                    <span class="text-xs">1k</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- RIGHT SIDEBAR -->
+      <div class="third w-full hidden md:block flex flex-col h-screen">
+
+            <div class="search m-3">
+                <input type="text" class="w-56 rounded-full bg-[#16181c] px-4 py-2 text-white font-bold"
+                    placeholder="Search">
+            </div>
+            <div class="whats sticky top-0 m-3 bg-[#16181c] w-56 py-5 rounded-xl space-y-3">
+
+                <h1 class="text-xl font-bold px-3">whats Happening</h1>
+
+                <div class="item px-3 p-3 hover:bg-gray-800 cursor-pointer">
+                    <div class="text-sm text-gray-400">Trending in india</div>
+                    <div class="font-bold">#orry</div>
+                    <div class="text-sm text-gray-400">40.2k Posts</div>
+                </div>
+                <div class="item px-3 p-3 hover:bg-gray-800 cursor-pointer">
+                    <div class="text-sm text-gray-400">Trending in india</div>
+                    <div class="font-bold">#Payal</div>
+                    <div class="text-sm text-gray-400">50.2k Posts</div>
+                </div>
+                <div class="item px-3 p-3 hover:bg-gray-800 cursor-pointer">
+                    <div class="text-sm text-gray-400">Trending in india</div>
+                    <div class="font-bold">#Web DEVLOPER</div>
+                    <div class="text-sm text-gray-400">30.2k Posts</div>
+                </div>
+                <div class="item px-3 p-3 hover:bg-gray-800 cursor-pointer">
+                    <div class="text-sm text-gray-400">Trending in india</div>
+                    <div class="font-bold">#Software Engineer</div>
+                    <div class="text-sm text-gray-400">40.2k Posts</div>
+                </div>
+            </div>
+            <div class="who sticky top-[50vh] m-3 bg-[#16181c] w-56 py-5 rounded-xl space-y-3">
+
+                <h1 class="text-xl font-bold px-3">Who To Follow</h1>
+
+                <div class="item px-3 p-3 flex justify-between items-center gap-2 hover:bg-gray-800 cursor-pointer">
+                    <div class="flex gap-3">
+                        <div class="p1"><img class="p-3 w-12 h-12"
+                                src="data:image/png;base64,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"
+                                alt="vercel"></div>
+                        <div class="p2">
+                            <div>Vercel</div>
+                            <div class="text-gray-500">@vercel</div>
+                        </div>
+                    </div>
+                    <div class="p3">
+                        <button class="bg-white text-black rounded-full px-4 py-1 font-bold">Follow</button>
+                    </div>
+                </div>
+                <div class="item px-3 p-2 flex justify-between items-center gap-2 hover:bg-gray-800 cursor-pointer">
+                    <div class="flex gap-3">
+                        <div class="p1"><img class="p-2 w-18 h-12"
+                                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAdVBMVEX////zUyWBvAYFpvD/ugj/uAAAo/B8ugD83tfm8dPzTx7/+vnu9eKs0mv3nYq11oD/1YH4/P//9eL/0GzT7fz/8dP1dVTzSgrzSxaAyvZAt/P1cEz95N38/fnyRwDzQQD5r570+e3M46aS0vf/+e3/1Hr/46nJNUUCAAABP0lEQVR4nO3cRwoCQRRFUXPOqc253f8SHdk4KHAgX0HPrWnB42zgl0qSJOmv2raiK6Z27eh6KeFmv8zeeK+/HLqPqV4zun5KuOiUY8uehJXYCAkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT8r3GTL2L5+v/Q4iK4QnobRnVNCSZL0D11W0Y0fU9d8FFt+SwnXjegK4aQe3TQtrMb2LKzFRkhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISEhISPhp4a/fL52FV0zt5tFNUkJJkvSz3QHoCABuxiKjPwAAAABJRU5ErkJggg=="
+                                alt="vercel"></div>
+                        <div class="p2">
+                            <div>Shed.js</div>
+                            <div class="text-gray-500">@shad.js</div>
+                        </div>
+                    </div>
+                    <div class="p3">
+                        <button class="bg-white text-black rounded-full px-4 py-1 font-bold">Follow</button>
+                    </div>
+                </div>
+                <div class="item px-3 p-3 flex justify-between items-center gap-2 hover:bg-gray-800 cursor-pointer">
+                    <div class="flex gap-3">
+                        <div class="p1"><img class="p-3 w-14 h-12"
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQbbPEIyuaRHoSqA6Ty5iikRtgNuEs5Na7qQ&s"
+                                alt="react"></div>
+                        <div class="p2">
+                            <div>React</div>
+                            <div class="text-gray-500">@react</div>
+                        </div>
+                    </div>
+                    <div class="p3">
+                        <button class="bg-white text-black rounded-full px-4 py-1 font-bold">Follow</button>
+                    </div>
+                </div>
+                <div class="text-blue-700 cursor-pointer hover:underline my-5 px-3">Show More</div>
+            </div>
+<!-- <div class="terms mt-auto m-3 text-xs text-gray-500 px-3 py-5 space-y-1"> -->
+    <div class="terms sticky bottom[90vh] fixed m-3 text-slate-400 w-1/2 text-xs px-3 py-5 space-y-1">
+                <span class=" hover:underline cursor-pointer mr-2">Terms of Service</span>
+                <span class=" hover:underline cursor-pointer mr-2">Privacy Policy</span>
+                <span class=" hover:underline cursor-pointer mr-2">Cookie Policy</span>
+                <span class=" hover:underline cursor-pointer mr-2">Accessblity</span>
+                <span class=" hover:underline cursor-pointer mr-2">Ads info</span>
+                <span class=" hover:underline cursor-pointer mr-2">More</span>
+                <span class=" hover:underline cursor-pointer mr-2">© 2024 X Clone</span>
+            </div>
+
+        </div>
+
+
+</body>
+
+</html>
